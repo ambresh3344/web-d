@@ -1,0 +1,81 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif; /* Spelling fix: font-family & sans-serif */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Block Example */
+header {
+    display: block;
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Inline Example */
+header span {
+    display: inline;
+    color: red;
+    font-weight: bold;
+}
+
+/* Inline-block Navigation */
+.inline-block-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+    background-color: #87cefa; /* Thoda dark shade taaki body se alag dikhe */
+}
+
+.inline-block-menu li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.inline-block-menu a {
+    display: block;
+    text-decoration: none;
+    padding: 10px 15px;
+    color: black;
+}
+
+.inline-block-menu a:hover {
+    background-color: deepskyblue;
+    color: white;
+}
+
+/* Float Navigation */
+.float-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: lightgreen;
+    overflow: hidden; /* Zaroori: Iske bina background color nahi dikhega */
+}
+
+.float-menu li {
+    float: left;
+    margin-right: 10px;
+}
+
+.float-menu a {
+    display: block;
+    text-decoration: none;
+    padding: 10px 15px;
+    color: black;
+}
+
+.float-menu a:hover {
+    background-color: seagreen;
+    color: white;
+}
+
+/* Clear Example */
+.clear {
+    clear: both;
+    background-color: lightyellow;
+    padding: 10px;
+    margin-top: 10px;
+}
